@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratory Services</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        
+  <link rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body{font-family:Arial, sans-serif;}
+
+    .lite ,button{
+      border-radius: 20px;
+      width: 30px;
+      height: 30px;
+      align-items: end;
+      border: none;
+    }
+    .dark{
+    background-color: black;
+    color: white;
+}
+.light{
+    background: white;
+    color: black;
+}
+    /* HERO */
+    .hero{
+      background-image: url('labatory.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 90vh;
+      color: white;
+      display: flex;
+      align-items: center;
+    }
+    .hero .overlay{
+      background: rgba(0,0,0,0.6);
+      padding: 50px;
+      border-radius: 12px;
+    }
+
+    /* SERVICES */
+    .service-card{
+      height: 250px;
+      background-size: cover;
+      background-position: center;
+      color: white;
+      border-radius: 15px;
+      display: flex;
+      align-items: end;
+      padding: 20px;
+    }
+
+    /* TESTS */
+    .test-box{
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      transition: 0.3s;
+    }
+    .test-box:hover{
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+    .row{
+      /* height: 350px; */
+      /* width: 500px; */
+      background-size: cover;
+      background-position: center;
+      color: white;
+      border-radius: 15px;
+      display: flex;
+      align-items: end;
+      padding: 20px;   
+    }
+    .test-box{
+        height: 180px;
+    }
+
+    footer{
+      /* background: #0d6efd; */
+      /* color: white; */
+      padding: 20px 0;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container">
+    <a class="navbar-brand" href="#">LabCare</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#tests">Tests</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+     <div class="lit">
+    <button id="Btn" onclick="one()">
+  <i class="fa-solid fa-sun"></i>
+  <!-- <i class="fa-solid fa-sun"></i> -->
+</button>
+          </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="container text-center">
+    <div class="overlay">
+      <h1>Advanced Laboratory Testing</h1>
+      <p class="lead">Accurate • Reliable • Fast Results</p>
+      <a href="#contact" class="btn btn-light btn-lg">Book a Test</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Our Laboratory Services</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="service-card" style="background-image:url('Bloodtesting.jpg')">
+          <h5>Blood Testing</h5>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="service-card" style="background-image:url('urine.png')">
+          <h5>Urine Analysis</h5>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="service-card" style="background-image:url('xrays.jpg')">
+          <h5>X-Ray & Imaging</h5>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTS -->
+<section id="tests" class="bg-light py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Popular Tests</h2>
+    <div class="row g-4">
+      <div class="col-md-3"><div class="test-box " style="background-image: url('CBC.jpeg ');">CBC Test</div></div>
+      <div class="col-md-3"><div class="test-box" style="background-image: url('bloodsugar.jpeg');">Blood Sugar</div></div>
+      <div class="col-md-3"><div class="test-box" style="background-image: url('thyroid.jpeg');">Thyroid Test</div></div>
+      <div class="col-md-3"><div class="test-box" style="background-image: url('liver.jpeg');">Liver Function</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Contact Laboratory</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <form>
+          <input type="text" class="form-control mb-3" placeholder="Full Name">
+          <input type="email" class="form-control mb-3" placeholder="Email">
+          <input type="text" class="form-control mb-3" placeholder="Test Name">
+          <button class="btn btn-primary w-100">Submit</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center">
+  <p class="mb-0">© 2025 LabCare Laboratory. All Rights Reserved By Noz Ali.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+<script>
+
+   
+   
+let clr=document.querySelector('btn');
+   let curr='light'
+   let body=document.querySelector('body');
+   let icon=document.querySelector('i')
+     function one(){
+        if(curr==='light'){
+            curr='dark'
+           icon.classList.add('fa-moon')
+           icon.classList.remove('fa-sun')
+            body.classList.add('dark')
+           body.classList.remove('light')
+        }else{
+            curr='light';
+            icon.classList.add('fa-sun')
+            icon.classList.remove('fa-moon')
+             body.classList.add('light')
+           body.classList.remove('dark')
+        }
+     }
+</script>
